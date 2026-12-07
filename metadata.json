@@ -1,0 +1,6 @@
+{
+  "name": "Clearlist",
+  "description": "A simple, fast to-do list application with real-time cross-platform synchronization across desktop, mobile, and tablet browsers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
